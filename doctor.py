@@ -3,3 +3,4 @@ def doctor_details():
     specialization = "Cardiology"
     print("Doctor Name:", name)
     print("Specialization:", specialization)
+    print("hello")
